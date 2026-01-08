@@ -1,0 +1,13 @@
+.env
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/storage/*.log
+/.idea
+/.vscode
+.DS_Store
+__MACOSX
+*.zip
+*.rar
+cookies.txt
